@@ -16,7 +16,7 @@ let package = Package(
         // Dependencies declare other packages that this package depends on.
         // .package(url: /* package url */, from: "1.0.0"),
         .package(url: "https://github.com/facephi-clienters/SDK-CorePackage-SPM.git", .exactItem("2.12.0")),
-        .package(url: "https://github.com/facephi-clienters/FPHICaptureWidget-SPM.git",  .exactItem("1.4.3"))
+        .package(url: "https://github.com/facephi-clienters/FPHICaptureWidget-SPM.git",  .exactItem("1.4.4"))
     ],
     targets: [
         // Targets are the basic building blocks of a package. A target can define a module or a test suite.
@@ -29,7 +29,7 @@ let package = Package(
                           ],
         ),
         .binaryTarget(name: "captureComponent",
-        url: "https://facephicorp.jfrog.io/artifactory/spm-pro-fphi/SDK/FPHISDKCaptureComponent/2.12.0/captureComponent.zip",
-        checksum: "0124c89f0098ff083363bfe6babf16558f57c4d38ebd456fe161c019c43590cc"),
+        url: "https://facephicorp.jfrog.io/artifactory/spm-pro-fphi/SDK/FPHISDKCaptureComponent/2.12.1/captureComponent.zip",
+        checksum: "49dc730fe452a6eb55f438123440040bf19fbdaf103c53e7690ae2496e1de558"),
     ]
 )
